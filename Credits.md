@@ -1,0 +1,1 @@
+This page is to credit the people that made wads I have used in my custom wad pack
