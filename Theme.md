@@ -1,4 +1,4 @@
-The first step in my design process is to generate a theme for my single player level. I searched through some wads to come up with a theme and used some of those wads to create my own custom wad. 
+The first step in my design process is to generate a theme for my single player level. By creating I searched through some wads to come up with a theme and used some of those wads to create my own custom wad. 
 
 
 Where is this place in the world?
@@ -9,3 +9,4 @@ Infernopolis...Where hell meets hell. In this bloody and demonic episode of Quak
 
 
 <img width="1490" alt="image" src="https://user-images.githubusercontent.com/90341230/226776800-6a7f4724-acba-49d3-8acf-4cffde1848ee.png">
+
