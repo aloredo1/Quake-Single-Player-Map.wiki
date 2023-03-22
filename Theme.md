@@ -1,3 +1,6 @@
+The first step in my design process is to generate a theme for my single player level. I searched through some wads to come up with a theme and used some of those wads to create my own custom wad. 
+
+
 Where is this place in the world?
 Infernopolis...Where hell meets hell. In this bloody and demonic episode of Quake you fight your way to stop the never ending suffering. Fight your way through the scorching hot walls of hell while battling soul sucking demons. Your goal is find to the toilet and there's only one toilet in hell and it Satan's..... Use your holy water and your crucifix given to you by your god to survive through the hour. 
 
