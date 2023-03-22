@@ -1,12 +1,6 @@
 Where is this place in the world?
+Infernopolis...Where hell meets hell. In this bloody and demonic episode of Quake you fight your way to stop the never ending suffering. Fight your way through the scorching hot walls of hell while battling soul sucking demons. Your goal is find to the toilet and there's only one toilet in hell and it Satan's..... Use your holy water and your crucifix given to you by your god to survive through the hour. 
 
-What should the player be on the lookout for?
-
-Who's really in control
-
-Where's the toilet?
-
-What here is powerful or valuable?
 
 <img width="1301" alt="image" src="https://user-images.githubusercontent.com/90341230/226776428-d991209a-337b-402c-9544-3972bbbcb511.png">
 
