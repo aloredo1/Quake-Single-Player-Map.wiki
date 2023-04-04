@@ -12,7 +12,7 @@ This room will be similar to the 1st combat room but will introduce new enemies.
 # Special Room | Special Gun Pickup
 This room will hold a gun pickup that the player will need to progress the game. This room could have a puzzle that the player will need to solve before being rewarded with the new weapon. Or a mini boss fight with a heavy archetype enemy.
 
-# Secret Rooms | 
+# Secret Rooms | Secret Area
 There will be two secret rooms where that the player can access through exploration. These rooms will be before the The big fight sequence which will allow the player to stock up on health & ammo and other pickups. 
 
 # Satan's Army | Combat Room before boss fight
