@@ -3,15 +3,17 @@ These are the areas that will make up my level!
 # Porta Potty To Hell | Starting Room
 This will be the starting room that the player begins the level from. This will be a neutral room so the player won't be in combat and this room will be more to set the tone and theme of the level. This room will focus on the visuals so I plan on making it look disgusting, bloody and gory as this map will be themed around the only toilet in hell. Maybe a gun pickup to start the level off
 
-
 # Lobby | 1st Combat room
 This room will be where I introduce combat for the first time. I'll introduce either the fiend or the rottweiler. These are both melee based enemies and should be easy to kill. This could be where I introduce an interactive element that will be repeatedly used in the level. 
 
-# | 2nd Combat room
+# Basement | 2nd Combat room
 This room will be similar to the 1st combat room but will introduce new enemies. This room will have health and ammo pickups and the difficulty in combat will be increased. This room might also include a fight sequence where the player is able to use a special power up!
 
 # Special Room | Special Gun Pickup
 This room will hold a gun pickup that the player will need to progress the game. This room could have a puzzle that the player will need to solve before being rewarded with the new weapon. Or a mini boss fight with a heavy archetype enemy.
+
+# Secret Rooms | 
+There will be two secret rooms where that the player can access through exploration. These rooms will be before the The big fight sequence which will allow the player to stock up on health & ammo and other pickups. 
 
 # Satan's Army | Combat Room before boss fight
 Before the boss fight Satan's minions will try to exterminate you. This room will have a big fight sequence with lots of pickups. This room could also have a bit a platforming where the player starts off low and needs to escalate to where the next room will be. 
