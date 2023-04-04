@@ -22,7 +22,8 @@ This will be where the only toilet is and to get to it the player will need to d
 
 # Bubble Diagram 
 
-![The only toilet in Hell](https://user-images.githubusercontent.com/90341230/229938102-ac941420-e3a2-4dce-a546-cf02f30fde81.jpg)
+![The only toilet in Hell (1)](https://user-images.githubusercontent.com/90341230/229938759-ae96b7bf-99bf-4b82-b071-ed266cee0cb3.jpg)
+
 
 
 
