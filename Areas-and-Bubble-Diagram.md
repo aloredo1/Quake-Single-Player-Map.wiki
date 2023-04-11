@@ -31,7 +31,8 @@ This will be where the only toilet is and to get to it the player will need to d
 
 2nd draft of bubble diagram
 
-![image](https://user-images.githubusercontent.com/90341230/231178949-95b6f9db-389f-4ab2-abbd-84dffc5823f9.png)
+![The only toilet in Hell](https://user-images.githubusercontent.com/90341230/231180383-ae78deed-228d-44de-81ac-0b6d0ad2a037.jpg)
+
 
 
 
