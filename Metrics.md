@@ -1,0 +1,1 @@
+This page shows all the metrics used for my map.
