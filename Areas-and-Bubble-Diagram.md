@@ -31,6 +31,8 @@ This will be where the only toilet is and to get to it the player will need to d
 
 2nd draft of bubble diagram
 
+
+This is the 2nd draft of my bubble diagram as my first draft was too linear. This version focuses more on "Satan's Army" as this will be the room that the player will backtrack through the most. Since there will be some backtracking through "Satan's Room" there will be hidden/locked doors that the player will have to unlock before being able to progress.
 ![image](https://user-images.githubusercontent.com/90341230/231180580-01c7d3de-d32a-468c-94ae-b68b27d05138.png)
 
 
