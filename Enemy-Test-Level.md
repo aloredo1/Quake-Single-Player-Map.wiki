@@ -29,3 +29,11 @@ For the hound I wanted to see how high it could jump and what obstacles could it
 ![image](https://user-images.githubusercontent.com/90341230/232887093-a7e1f112-cf9b-4ec7-8896-3e4c48affc58.png)
 
 
+# Vore
+
+For the Vore I wanted to test how far the player could be before it would trigger and start throwing projectiles. I decided to test this on this enemy and not on the zombie since the Zombie's projectiles are capped off due to them having an arch but the Vore's projectiles track the player so I thought this would be good info to know as to not cause any disturbances or areas that are too difficult within my level. 
+
+![image](https://user-images.githubusercontent.com/90341230/232890783-f780f58e-6de4-4520-ad92-48e657bc078d.png)
+
+
+
