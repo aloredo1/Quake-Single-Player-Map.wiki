@@ -7,3 +7,6 @@ I tested different things for each of the enemies I use in my level since they a
 
 For the Zombie I tested the range at how far it can throw its flesh and if it can throw over a wall. 
 ![image](https://user-images.githubusercontent.com/90341230/232884139-3b8f82cd-9148-497b-af0c-67dea187bf13.png)
+
+This image show the range of the zombie when at varying heights. At a taller height the zombie has more range. 
+![image](https://user-images.githubusercontent.com/90341230/232884506-4e8b63b6-74f2-4354-ae82-6480580f4adc.png)
