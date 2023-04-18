@@ -17,6 +17,10 @@ For the fiend enemy I wanted to test how far it could jump. I did this by laying
 
 ![image](https://user-images.githubusercontent.com/90341230/232885152-66382463-06da-4355-b65e-f82d91501e09.png)
 
+I also tested how high it can jump. 
+![image](https://user-images.githubusercontent.com/90341230/232887624-a23fa51b-abcc-4f72-bbd5-45ad2a6cce4e.png)
+
+
 
 # Rottweilier
 
