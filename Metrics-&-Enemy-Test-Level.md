@@ -1,5 +1,5 @@
 
-![image](https://user-images.githubusercontent.com/90341230/232643795-5296cec9-a234-4919-8ee2-4463735446e0.png)
+![image](https://user-images.githubusercontent.com/90341230/232646022-de9c6362-bf5f-468e-a273-d072ce70967c.png)
 Using the Quake Grid 16 I am counting every square as 1 unit. This is what I used to measure out my units for jump height, jump width, cover height etc. 
 How many Quake units for your narrowest path you want to use?
 How wide is the standard path?
