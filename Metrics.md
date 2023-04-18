@@ -27,7 +27,7 @@ The player can clear 1 unit and 2 unit heights but this is the maximum the playe
 ![image](https://user-images.githubusercontent.com/90341230/232897733-15ad67d7-e8fd-4670-b091-63045d3e4795.png)
 
 
-# Easiest Jump width
+# Easiest Jump Width
 This is the shortest I would have a easy jump be in my level. Anything less than this and the player could easily just walk across. 
 ![image](https://user-images.githubusercontent.com/90341230/232898396-2f06c6d5-9f49-44ac-aeb0-930cc393ed94.png)
 
