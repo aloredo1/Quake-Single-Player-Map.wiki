@@ -17,3 +17,11 @@ For the fiend enemy I wanted to test how far it could jump. I did this by laying
 
 ![image](https://user-images.githubusercontent.com/90341230/232885152-66382463-06da-4355-b65e-f82d91501e09.png)
 
+
+# Rottweilier
+
+For the hound I wanted to see how high it could jump and what obstacles could it clear
+
+![image](https://user-images.githubusercontent.com/90341230/232887093-a7e1f112-cf9b-4ec7-8896-3e4c48affc58.png)
+
+
