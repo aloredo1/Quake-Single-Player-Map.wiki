@@ -10,3 +10,10 @@ For the Zombie I tested the range at how far it can throw its flesh and if it ca
 
 This image show the range of the zombie when at varying heights. At a taller height the zombie has more range. 
 ![image](https://user-images.githubusercontent.com/90341230/232884506-4e8b63b6-74f2-4354-ae82-6480580f4adc.png)
+
+
+# Fiend
+For the fiend enemy I wanted to test how far it could jump. I did this by laying out a couple platforms all at different lengths away from my platform to allow for the fiend to trigger, jump and see if it could make it to where I was standing. 
+
+![image](https://user-images.githubusercontent.com/90341230/232885152-66382463-06da-4355-b65e-f82d91501e09.png)
+
