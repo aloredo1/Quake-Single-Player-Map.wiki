@@ -30,11 +30,11 @@ Doors are mainly used to separate areas. I have simple uses of doors in my level
 To open the doors to the final boss area the player must collect two keys; The gold and silver keys. This is indicated through the two posts in front of the boss door. Each of the keys resides in a different area of the map where the player will have to figure out a sequence of buttons of fight enemies to open the path to the keys. Each of these keys triggers a counter which has a count of 2. Once the counter has reached the count of 2 the boss door will open for the player.
 <img width="689" alt="image" src="https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/bb50d3cf-9c9e-4e39-87ac-0174f92366d2">
 
-## Gold Key
+### Gold Key
 
 <img width="518" alt="image" src="https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/7180cca1-91e2-474f-be0b-cb931e09aef4">
 
-## Silver Key
+### Silver Key
 
 <img width="515" alt="image" src="https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/977e1781-3613-438d-8d23-85790e2c88ba">
 
