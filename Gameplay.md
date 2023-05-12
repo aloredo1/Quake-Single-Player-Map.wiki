@@ -15,6 +15,12 @@ Silver Key
 
 <img width="537" alt="image" src="https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/7817159a-ab23-4d76-8237-9f555a82e46b">
 
+<img width="520" alt="image" src="https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/26aa3c14-d6b3-49b0-825b-c39c6e033d55">
+
+<img width="578" alt="image" src="https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/c58178e9-f939-4d49-9aa8-364cff153cee">
+
+<img width="521" alt="image" src="https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/c11b3acf-9603-483d-b48a-3774fb33d2fc">
+
 
 
 
