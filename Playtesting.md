@@ -17,7 +17,7 @@ Another criticism I received more than once was based on the pacing of the map
 
 This is another element that I will have to iterate on as to find a balance between slow and fast paced gameplay. 
 
-## Takeaways
+### Takeaways
 
 I think the overall takeaways from this playtest session is too find a good balance between easy and engaging and finding a balance between slow and fast pace. Also, to continue the architecture/style that I have going as a I received compliments on that aspect of my level. 
 
