@@ -21,7 +21,7 @@ This is another element that I will have to iterate on as to find a balance betw
 
 I think the overall takeaways from this playtest session is too find a good balance between easy and engaging and finding a balance between slow and fast pace. Also, to continue the architecture/style that I have going as a I received compliments on that aspect of my level. 
 
-# Playtest 2
+# Playtest Session 2
 
 For this playtest session I was worried about the length of my level so I asked my playtesters what they thought about the length. 
 
