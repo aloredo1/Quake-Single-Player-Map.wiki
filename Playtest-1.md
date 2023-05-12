@@ -23,5 +23,38 @@ I think the overall takeaways from this playtest session is too find a good bala
 
 # Playtest 2
 
+For this playtest session I was worried about the length of my level so I asked my playtesters what they thought about the length. 
+
+One question I asked this time was "_How does the level feel in terms of length? (too short or too long_)"
+
+This is some of the feedback I received:
+
+* "_I think it's just the right length_"
+* "_The play time is good. I complete it in good time._"
+* "_Maybe a little short since you can skip the enemies in the lava area, but I don't think it's way too short that it's noticeable or makes it less fun._"
+* "_I didn't get to the end but it felt like it might of bet just a bit too long_"
+
+While the I did get some mixed feedback based on the levels length I think my fear of the level being too short was diminished! Nobody thought it was incredibly short which was my worry. 
+
+
+Another question I asked was "_Is there anything that my map is missing that you think I should add?_"
+
+I threw this question in because I did feel like my map was missing something but didn't know what. So I wanted to see what others had in mind. Here are some of their responses:
+
+* "_More cover_"
+* "_Some cover and health pickups_"
+* "_I think you should add stairs up to the final toilet and made the bowl the level end_"
+* "_The room with the fiend feels very unthreatening I think there should be maybe one or two ranged enemies in that room_"
+
+The takeaway from this question was too add more cover. The rooms where the keys are located do seem open so that is something I will iterate on. The comment about adding stairs leading up the toilet is a great suggestion as I will definitely be implementing that idea.
+
+
+
+
+
+
+
+
+
 
 
