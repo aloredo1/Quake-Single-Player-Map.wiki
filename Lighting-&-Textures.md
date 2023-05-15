@@ -1,5 +1,16 @@
 # Lighting
 
+![image](https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/3292aca6-2fcc-4a3d-9975-1515e3e8af5e)
+
+![image](https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/097a1a40-dd4c-4363-a4c1-eb25b0d90f49)
+
+
+
+![image](https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/1873a232-63fd-4001-9164-245d4dc25298)
+
+![image](https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/9839700b-2781-4f61-abfe-f5a0850b786c)
+
+
 
 
 
