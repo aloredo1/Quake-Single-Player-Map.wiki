@@ -1,5 +1,6 @@
 # Lighting
 
+Here are some of areas of my map with and without lighting. 
 ![image](https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/3292aca6-2fcc-4a3d-9975-1515e3e8af5e)
 
 ![image](https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/097a1a40-dd4c-4363-a4c1-eb25b0d90f49)
