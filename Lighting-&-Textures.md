@@ -1,11 +1,13 @@
 # Lighting
 
 Here are some of areas of my map with and without lighting. 
+
+This room had a lot of lighting put in to allow for a wide coverage. I was aiming for very dramatic and scarce lighting throughout this level. 
 ![image](https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/3292aca6-2fcc-4a3d-9975-1515e3e8af5e)
 
 ![image](https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/097a1a40-dd4c-4363-a4c1-eb25b0d90f49)
 
-
+Here is another example of that dramatic lighting that I was aiming for. I decided that I wanted to have lots of shadows in my map as I thought it fit the theme of my map best. 
 
 ![image](https://github.com/aloredo1/Quake-Single-Player-Map/assets/90341230/1873a232-63fd-4001-9164-245d4dc25298)
 
